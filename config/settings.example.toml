@@ -1,0 +1,29 @@
+[app]
+name = "http-semantic-api"
+host = "0.0.0.0"
+port = 8000
+
+[model]
+path = "models/http_semantic_model.pt"
+threshold = 0.41
+device = "auto"
+max_len_override = 0
+cpu_threads = 0
+cpu_interop_threads = 0
+cpu_quantize = false
+
+[memory]
+enabled = true
+path = "data/http_structure_memory.json"
+autosave_every = 100
+autosave_interval_sec = 60
+max_keys = 200000
+weight = 0.35
+min_count = 3
+max_abs_delta = 0.8
+learn_min_abs_margin = 0.8
+
+[feedback]
+enabled = true
+path = "data/http_structure_feedback.jsonl"
+reload_sec = 10

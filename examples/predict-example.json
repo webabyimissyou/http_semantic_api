@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "url": "/api/login?redirect=%2Fadmin",
+  "http_version": "HTTP/1.1",
+  "headers": {
+    "Host": "example.local",
+    "User-Agent": "curl/8.5.0",
+    "Content-Type": "application/x-www-form-urlencoded",
+    "Referer": "https://example.local/login"
+  },
+  "body": "username=admin' OR '1'='1&password=test"
+}

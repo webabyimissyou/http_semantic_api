@@ -1,0 +1,15 @@
+{
+  "saved_at": 0,
+  "items": {
+    "POST|sample.local|/api/login|q:redirect": {
+      "total_w": 12.0,
+      "attack_w": 10.0,
+      "last_seen": 0.0
+    },
+    "GET|sample.local|/index.html|q:": {
+      "total_w": 8.0,
+      "attack_w": 0.0,
+      "last_seen": 0.0
+    }
+  }
+}

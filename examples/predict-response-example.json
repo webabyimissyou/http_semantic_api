@@ -1,0 +1,9 @@
+{
+  "verdict": "攻击",
+  "score": 0.913274,
+  "margin": 2.670531,
+  "threshold": 0.41,
+  "normalized_http": "POST /api/login?redirect=%2Fadmin HTTP/1.1\nHost: example.local\nUser-Agent: curl/8.5.0\nContent-Type: application/x-www-form-urlencoded\nReferer: https://example.local/login\n\nusername=admin' OR '1'='1&password=test",
+  "model_kind": "semantic_step6_pt",
+  "device": "cpu"
+}
